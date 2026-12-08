@@ -816,8 +816,8 @@ MonoBehaviour:
   climbDurationSeconds: 300
   playerTransform: {fileID: 2062127131}
   playerResetPosition: {x: 0, y: 1.5, z: -20}
-  monolith: {fileID: 0}
-  risingFluid: {fileID: 0}
+  monolith: {fileID: 195978652}
+  risingFluid: {fileID: 1527098409}
   timerText: {fileID: 0}
   heightText: {fileID: 0}
 --- !u!114 &1527098403
@@ -914,7 +914,7 @@ MonoBehaviour:
   hotbarTools: {fileID: 2062127132}
   playerTransform: {fileID: 2062127131}
   playerController: {fileID: 2062127133}
-  risingFluid: {fileID: 0}
+  risingFluid: {fileID: 1527098409}
   dangerMarginMeters: 8
 --- !u!114 &1527098408
 MonoBehaviour:
@@ -1694,9 +1694,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7592d8a01608fb4b192594984546e52d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlockPlacementOutline
-  hotbarTools: {fileID: 0}
-  cameraTransform: {fileID: 0}
-  playerCollider: {fileID: 0}
+  hotbarTools: {fileID: 2062127132}
+  cameraTransform: {fileID: 330585546}
+  playerCollider: {fileID: 2062127129}
   reachDistance: 64
   interactLayers:
     serializedVersion: 2
