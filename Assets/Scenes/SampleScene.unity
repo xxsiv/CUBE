@@ -1546,7 +1546,6 @@ GameObject:
   - component: {fileID: 2062127134}
   - component: {fileID: 2062127135}
   - component: {fileID: 2062127136}
-  - component: {fileID: 2062127137}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -1748,23 +1747,10 @@ MonoBehaviour:
   maxWalkSpeedRef: 7.5
   modelYawOffset: 0
   playerBodyLayerName: PlayerBody
-  proxyClipShader: {fileID: 4800000, guid: eb11745a8a2e1d41992c1656de39f435, type: 3}
+  proxyClipShader: {fileID: 0}
   proxyClipInset: 0.01
   minProxyScale: 0.4
   maxProxyScale: 3
---- !u!114 &2062127137
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2062127128}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4250ee27b5c9319d4bc97bd5d97f927c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MenuVisibilityGuard
-  targetsToHide: []
 --- !u!1 &2126028012
 GameObject:
   m_ObjectHideFlags: 0
